@@ -1,0 +1,86 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Semeur Numérique Gabon | Modèles Graphiques Prêts à l'Emploi</title><meta name="description" content="Bibliothèque de modèles CSS/HTML pour annoncer les cultes et diffuser des versets à Libreville. Sans backend, 100% mobile."><meta name="keywords" content="eglise, gabon, libreville, communication, css, html, templates, versets, cultes"><link rel="canonical" href="https://danymumbere.github.io/semeur-numerique-gabon/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Semeur Numérique Gabon | Modèles Graphiques Prêts à l'Emploi"><meta property="og:description" content="Bibliothèque de modèles CSS/HTML pour annoncer les cultes et diffuser des versets à Libreville. Sans backend, 100% mobile."><meta property="og:url" content="https://danymumbere.github.io/semeur-numerique-gabon/"><meta property="og:image" content="https://danymumbere.github.io/semeur-numerique-gabon/og.svg"><meta property="og:image:alt" content="Semeur Numérique Gabon | Modèles Graphiques Prêts à l'Emploi"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Semeur Numérique Gabon | Modèles Graphiques Prêts à l'Emploi"><meta name="twitter:description" content="Bibliothèque de modèles CSS/HTML pour annoncer les cultes et diffuser des versets à Libreville. Sans backend, 100% mobile."><meta name="twitter:image" content="https://danymumbere.github.io/semeur-numerique-gabon/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Semeur Numérique Gabon | Modèles Graphiques Prêts à l'Emploi","description":"Bibliothèque de modèles CSS/HTML pour annoncer les cultes et diffuser des versets à Libreville. Sans backend, 100% mobile.","url":"https://danymumbere.github.io/semeur-numerique-gabon/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div class="app-container" data-feature="accessibilite-mobile">
+  
+    <h1>Semeur Numérique Gabon</h1>
+    <p class="subtitle">Modèles graphiques pour cultes et versets — Gabon</p>
+    <nav class="app-nav">
+      <button id="nav-accueil" data-feature="affichage-accueil" class="active">Accueil Urgence</button>
+      <button id="nav-catalogue" data-feature="catalogue-templates">Modèles</button>
+      <button id="nav-editeur" data-feature="personnalisation-live">Éditeur Live</button>
+      <button id="nav-favoris" data-feature="favoris-locaux">Mes Favoris</button>
+    </nav>
+  
+
+  <main class="app-main">
+    <!-- SECTION ACCUEIL -->
+    <section id="section-accueil" class="app-section active" data-feature="affichage-accueil">
+      <div class="card-urgence" data-feature="mode-hors-ligne">
+        <h2>Sérénité du Vendredi Soir</h2>
+        <p>« Ne craignez point, tenez bon, et voyez la délivrance que l'Éternel va vous accorder en ce jour... » (Exode 14:13)</p>
+        <p class="urgence-info">Préparez vos cultes sereinement malgré les coupures d'Airtel/Moov. Les modèles ci-dessous fonctionnent 100 % hors-ligne.</p>
+      </div>
+      <div class="trending-section">
+        <h3>Templates Phares du Moment</h3>
+        <div id="liste-trending" class="grid-templates"></div>
+      </div>
+    </section>
+
+    <!-- SECTION CATALOGUE -->
+    <section id="section-catalogue" class="app-section" data-feature="catalogue-templates">
+      <div class="filter-bar">
+        <input type="text" id="input-recherche" placeholder="Rechercher un modèle..." aria-label="Rechercher un modèle">
+        <select id="select-filtre" aria-label="Filtrer par type">
+          <option value="tous">Tous les types</option>
+          <option value="culte">Annonce Culte</option>
+          <option value="verset">Verset du Jour</option>
+          <option value="jeune">Programme de Jeûne</option>
+          <option value="veillée">Veillée de Prière</option>
+        </select>
+      </div>
+      <div id="liste-templates" class="grid-templates"></div>
+    </section>
+
+    <!-- SECTION EDITEUR -->
+    <section id="section-editeur" class="app-section" data-feature="personnalisation-live">
+      <div class="editor-layout">
+        <div class="editor-controls">
+          <h3>Personnalisation Live</h3>
+          <div class="form-group">
+            <label for="input-titre-culte">Titre du culte ou thème</label>
+            <input type="text" id="input-titre-culte" value="Culte Spécial d'Action de Grâce" placeholder="Titre du culte ou thème">
+          </div>
+          <div class="form-group">
+            <label for="input-verset">Référence et texte du verset</label>
+            <textarea id="input-verset" placeholder="Référence et texte du verset">Psaume 121:1-2 — Je lève mes yeux vers les montagnes... D'où me viendra le secours ? Le secours me vient de l'Éternel.</textarea>
+          </div>
+          <div class="form-group">
+            <label for="input-horaire">Heure et lieu</label>
+            <input type="text" id="input-horaire" value="Dimanche 09h00 • Temple Akébé, Libreville" placeholder="Heure et lieu (ex: Dimanche 09h, Akébé)">
+          </div>
+          <div class="editor-actions">
+            <button id="btn-copier-css" class="btn primary" data-feature="copie-code-css">Copier le code CSS/HTML</button>
+            <button id="btn-telecharger-img" class="btn secondary" data-feature="export-image-canvas">Télécharger l'image PNG</button>
+            <button id="btn-ajouter-favoris" class="btn accent" data-feature="favoris-locaux">Ajouter aux favoris</button>
+            <button id="btn-partage-wa" class="btn whatsapp" data-feature="partage-reseaux">Partager sur WhatsApp</button>
+          </div>
+        </div>
+        <div class="editor-preview-container">
+          <h3>Aperçu Visuel (1080x1080)</h3>
+          <div id="aperçu-visuel" class="preview-card template-style-1">
+            <div class="preview-badge">Semeur Gabon</div>
+            <h4 id="prev-titre">Culte Spécial d'Action de Grâce</h4>
+            <p id="prev-verset">Psaume 121:1-2 — Je lève mes yeux vers les montagnes...</p>
+            <div id="prev-horaire" class="preview-footer">Dimanche 09h00 • Temple Akébé, Libreville</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FAVORIS -->
+    <section id="section-favoris" class="app-section" data-feature="favoris-locaux">
+      <h2>Mes Modèles Favoris</h2>
+      <p>Retrouvez ici vos templates enregistrés pour vos publications à Libreville, Port-Gentil et Franceville.</p>
+      <div id="liste-favoris" class="grid-templates"></div>
+    </section>
+  </main>
+</div>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Semeur%20Num%C3%A9rique%20Gabon%20%7C%20Mod%C3%A8les%20Graphiques%20Pr%C3%AAts%20%C3%A0%20l'Emploi%20https%3A%2F%2Fdanymumbere.github.io%2Fsemeur-numerique-gabon%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fsemeur-numerique-gabon%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
