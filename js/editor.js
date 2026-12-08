@@ -34,12 +34,37 @@ export function initEditor(selectedTemplate = null) {
   if (btnCopier) {
     btnCopier.onclick = () => {
       const codeHtml = `<div class="preview-card ${apercuVisuel ? apercuVisuel.className : 'template-style-1'}">\n  <div class="preview-badge">Semeur Gabon</div>\n  <h4>${inputTitre ? inputTitre.value : ''}</h4>\n  <p>${inputVerset ? inputVerset.value : ''}</p>\n  <div class="preview-footer">${inputHoraire ? inputHoraire.value : ''}</div>\n</div>`;
-      navigator.clipboard.writeText(codeHtml).then(() => {
-        alert("Code HTML/CSS copié dans le presse-papier ! Prêt à être collé.");
-      }).catch(err => {
-        console.error("Erreur de copie:", err);
-        alert("Impossible de copier automatiquement le code.");
-      });
+      const fallbackCopy = () => {
+        const textArea = document.createElement("textarea");
+        textArea.value = codeHtml;
+        textArea.style.position = "fixed";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+          const successful = document.execCommand('copy');
+          if (successful) {
+            alert("Code HTML/CSS copié dans le presse-papier !");
+          } else {
+            alert("Impossible de copier le code.");
+          }
+        } catch (err) {
+          console.error("Erreur de copie fallback:", err);
+          alert("Impossible de copier automatiquement le code.");
+        }
+        document.body.removeChild(textArea);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(codeHtml).then(() => {
+          alert("Code HTML/CSS copié dans le presse-papier ! Prêt à être collé.");
+        }).catch(err => {
+          console.warn("Clipboard API refusée, utilisation du fallback:", err);
+          fallbackCopy();
+        });
+      } else {
+        fallbackCopy();
+      }
     };
   }
 
